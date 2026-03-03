@@ -1,0 +1,17 @@
+LTspice 24.1.4 for Windows
+Circuit: D:\projects\mostql3\stage bandpass filter.net
+Start Time: Tue Mar  3 23:06:01 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+
+Simulation stopped by user.
+Total elapsed time: 431.480 seconds.
+
+Files loaded:
+D:\projects\mostql3\stage bandpass filter.net
+C:\Users\3bdel\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
